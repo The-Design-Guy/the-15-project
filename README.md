@@ -53,6 +53,11 @@ Commit → push → Vercel redeploys.
 | Voice: push-to-talk → `api/voice` (OpenAI transcription) → allowlisted actions | ✅ Implemented — NOT VERIFIED on device |
 | Offline service worker | ⛔ Not implemented |
 
+## AI workout playlists
+- `api/playlists.js` (uses OPENAI_API_KEY; optional PLAYLIST_MODEL). Music → AI workout playlists → Build with AI.
+- Reads the user's own Spotify playlists (+ top artists), AI builds 4 lists, the app matches songs on Spotify, user reviews, then creates private playlists "THE 15 · <MODE>" and links them to each mode.
+- Needs Spotify scopes user-top-read and user-read-private: users connected before this change should Disconnect and Connect again.
+
 ## Google Drive setup
 - OAuth Client ID (Web) is set in `index.html` (`G_ID`); scope `drive.file` only (the app sees only files it creates).
 - Google Cloud → Client → Authorized JavaScript origins must include `https://the-15-project.vercel.app`. Google Drive API must be enabled.
