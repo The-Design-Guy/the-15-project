@@ -916,7 +916,7 @@ html,body,*{scrollbar-color:#CAF70F #0B0B0B;}
 </div>
 </sc-if>
 <sc-if value="{{ aboutPop.show }}">
-<div role="dialog" aria-modal="true" aria-label="About" style="position:fixed;inset:0;z-index:81;background:#000000;overflow:auto;scrollbar-width:none">
+<div role="dialog" aria-modal="true" aria-label="About" style="position:fixed;inset:0;z-index:146;background:#000000;overflow:auto;scrollbar-width:none">
 <div style="position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;height:0"><button onClick="{{ aboutPop.close }}" aria-label="Close" style="margin:12px 12px 0 0;border:0;background:#000000;border-radius:5px;color:#FFFFFF;width:44px;height:44px;cursor:pointer;display:flex;align-items:center;justify-content:center"><img src="icons/close.svg" alt="" aria-hidden="true" style="display:block;width:20px;height:20px;filter:invert(1)"></button></div>
 <div style="max-width:720px;margin:0 auto;padding:68px 18px 72px;display:flex;flex-direction:column;gap:18px">
 <h1 style="margin:0;font-family:'Barlow Condensed';font-style:italic;font-weight:700;font-size:52px;line-height:calc(0.85em + var(--lhL,0px));text-transform:uppercase">About</h1>
@@ -930,7 +930,7 @@ html,body,*{scrollbar-color:#CAF70F #0B0B0B;}
 </div>
 </sc-if>
 <sc-if value="{{ termsPg.show }}">
-<div role="dialog" aria-modal="true" aria-label="Terms of Use" style="position:fixed;inset:0;z-index:80;background:#0B0B0B;overflow:auto;scrollbar-width:none">
+<div role="dialog" aria-modal="true" aria-label="Terms of Use" style="position:fixed;inset:0;z-index:145;background:#0B0B0B;overflow:auto;scrollbar-width:none">
 <div style="position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;height:0"><button onClick="{{ closeTerms }}" aria-label="Close" style="margin:12px 12px 0 0;border:0;background:#0B0B0B;border-radius:5px;color:#FFFFFF;width:44px;height:44px;cursor:pointer;display:flex;align-items:center;justify-content:center"><img src="icons/close.svg" alt="" aria-hidden="true" style="display:block;width:20px;height:20px;filter:invert(1)"></button></div>
 <div style="max-width:720px;margin:0 auto;padding:68px 18px 72px;display:flex;flex-direction:column;gap:14px">
 <span style="display:flex;align-items:center;gap:8px;font-size:12px;color:#E5E7EB;letter-spacing:1px;text-transform:uppercase"><span>The 15 Project</span><span aria-hidden="true" style="width:4px;height:4px;border-radius:50%;background:#CAF70F"></span><span>Effective {{ termsPg.date }}</span></span>
