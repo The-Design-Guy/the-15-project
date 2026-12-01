@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · THE 15 PROJECT</title>
+<meta name="description" content="How THE 15 PROJECT collects, uses, stores and protects your information, including Google Drive and Spotify data.">
+<link rel="icon" type="image/svg+xml" href="/brand/favicon.svg">
+<link rel="icon" type="image/png" href="/brand/favicon.png">
+<link rel="canonical" href="https://www.the15project.app/privacy">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700&family=Barlow+Condensed:ital,wght@1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/legal.css">
+</head>
+<body>
+<header class="top">
+  <a href="/home" class="brand"><img src="/brand/logo-wide.svg" alt="THE 15 PROJECT" height="28"></a>
+  <nav><a href="/home">About the app</a><a href="/terms">Terms</a><a class="btn small" href="/">Open the app</a></nav>
+</header>
+
+<main class="doc">
+<h1>Privacy Policy</h1>
+<p class="meta"><strong>THE 15 PROJECT</strong> · Effective date: December 1, 2026</p>
+
+<p>This Privacy Policy explains what information THE 15 PROJECT (the "App", available at <a href="https://www.the15project.app">www.the15project.app</a>) collects, how we use it, where it is stored, and the choices you have. The App is operated by <strong>THE DESIGN GUY LLC</strong>, a Pennsylvania limited liability company ("we", "us", "our").</p>
+
+<h2>1. The short version</h2>
+<ul>
+  <li>There is no account on our servers. Your profile, workouts, history and photos are stored in your own browser on your own device.</li>
+  <li>Google Drive and Spotify are optional. You choose whether to connect them, and you can disconnect at any time.</li>
+  <li>With Google Drive, the App can only access the folders you pick and the files it creates. Your Drive data goes directly between your browser and Google. It never passes through or is stored on our servers.</li>
+  <li>We do not sell your data, use it for advertising, or use Google user data to train AI models.</li>
+  <li>The App does not generate, alter or analyze images of people. Progress photos are never sent to any AI service.</li>
+</ul>
+
+<h2>2. Information stored on your device</h2>
+<p>When you set up and use the App, the following is saved in your browser's local storage on your device:</p>
+<ul>
+  <li><strong>Profile and onboarding answers:</strong> your name if you enter one, fitness goals, experience level, activity level, physical limitations you choose to share, and preferences.</li>
+  <li><strong>Training data:</strong> workout history, weights, measurements, notes, favorites and settings.</li>
+  <li><strong>Progress photos</strong>, if you choose to take or add them.</li>
+  <li><strong>Sign-in tokens</strong> for Google Drive and Spotify, if you connect them. These are short-lived access tokens and stay in your browser.</li>
+</ul>
+<p>We cannot see this data. Clearing your browser data or using the App's reset option deletes it from the device.</p>
+
+<h2>3. Google Drive (optional)</h2>
+<p>If you choose "Connect Google Drive", you sign in with Google and grant one permission:</p>
+<table>
+  <tr><th>Permission (scope)</th><th>What it allows</th><th>Why we need it</th></tr>
+  <tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Access only to folders you select with the Google Drive folder picker, and to files the App creates in them. No access to any other file in your Drive.</td><td>To back up and restore your App data and progress photos.</td></tr>
+</table>
+<p><strong>What we do with this access.</strong> The App:</p>
+<ul>
+  <li>creates and updates a backup file (<code>the15-data.json</code>) with your settings, history, weights, favorites, notes, mix log and profile, in the folder you choose for data;</li>
+  <li>uploads your progress photos as image files to the folder you choose for photos;</li>
+  <li>reads those same files back to restore your data on this or another device.</li>
+</ul>
+<p><strong>What we do not do.</strong> We do not read, list, change or delete any other files in your Drive. Google Drive data is transferred directly between your browser and Google's servers and is never sent to, stored on, or logged by our servers. We do not share Google user data with third parties, do not use it for advertising, and do not use it to develop, improve or train artificial intelligence or machine learning models. No person at THE DESIGN GUY LLC reads your Drive data.</p>
+<p><strong>Limited Use.</strong> THE 15 PROJECT's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p><strong>Disconnecting.</strong> You can disconnect Google Drive in the App's settings at any time. You can also remove the App's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Files the App created stay in your Drive until you delete them.</p>
+
+<h2>4. Spotify (optional)</h2>
+<p>If you connect Spotify, the App uses Spotify's sign-in to get permission to read what's playing, control playback on your devices, read your playlists and top items, read basic account details, and create or update workout playlists in your account. Spotify tokens are stored only in your browser.</p>
+<p>When you use the AI playlist feature, the names of your playlists, your top artists and the music preferences you set for each workout mode are sent to our server function and to OpenAI to suggest and build playlists. Spotify data is used only for these music features. You can disconnect Spotify in the App or at <a href="https://www.spotify.com/account/apps/">spotify.com/account/apps</a>.</p>
+
+<h2>5. Voice and AI features</h2>
+<p>Some features send limited data to our server functions (hosted on Vercel), which pass it to OpenAI to process the request:</p>
+<ul>
+  <li><strong>Voice commands and spoken onboarding:</strong> a short audio clip is sent to be transcribed into text. The audio is not stored by us.</li>
+  <li><strong>Onboarding chat:</strong> the answers you type or say during setup are sent to understand your goals and level.</li>
+  <li><strong>Playlists:</strong> as described in section 4.</li>
+</ul>
+<p>We do not keep these requests after responding, apart from short-term technical logs kept by our hosting provider. OpenAI processes them under its API terms, which state that API data is not used to train its models by default. <strong>Progress photos and Google Drive data are never sent to OpenAI or any other AI service.</strong></p>
+
+<h2>6. Service providers</h2>
+<ul>
+  <li><strong>Vercel</strong> hosts the App and runs its server functions.</li>
+  <li><strong>OpenAI</strong> processes voice, onboarding and playlist requests as described above.</li>
+  <li><strong>Google</strong> (Google Drive and Google Sign-In) and <strong>Spotify</strong> when you connect them.</li>
+  <li><strong>Google Fonts</strong> serves the App's fonts.</li>
+</ul>
+<p>We do not use advertising or analytics trackers.</p>
+
+<h2>7. Sharing and sale of data</h2>
+<p>We do not sell, rent or trade personal information. We share information only with the service providers above, only as needed to run the features you use, or when required by law.</p>
+
+<h2>8. Security</h2>
+<p>All connections use HTTPS. Your data stays on your device or in your own Google Drive and Spotify accounts. You are responsible for securing your device and accounts.</p>
+
+<h2>9. Retention and deletion</h2>
+<p>Data on your device stays until you delete it or clear your browser data. Backup files and photos in your Google Drive stay until you delete them from Drive. You can disconnect Google Drive or Spotify at any time, as described above.</p>
+
+<h2>10. Children</h2>
+<p>The App is intended for adults aged 18 and older. We do not knowingly collect personal information from children. Family activities are designed for adult-supervised participation.</p>
+
+<h2>11. Your rights</h2>
+<p>Depending on where you live, you may have rights to access, correct, delete or move your personal information. Because your data is stored on your device and in your own accounts, you can exercise most of these rights directly. For any request, contact us at the address below.</p>
+
+<h2>12. Changes</h2>
+<p>We may update this policy. We will change the effective date above and, for significant changes, show a notice in the App.</p>
+
+<h2>13. Contact</h2>
+<p>THE DESIGN GUY LLC, Pennsylvania, USA<br>Email: <a href="mailto:royiberkovich@gmail.com">royiberkovich@gmail.com</a></p>
+</main>
+
+<footer>
+  <p>© 2026 THE DESIGN GUY LLC · <a href="/home">About THE 15 PROJECT</a> · <a href="/terms">Terms of Use</a></p>
+</footer>
+</body>
+</html>

@@ -15,6 +15,7 @@ Static PWA + Vercel serverless functions. No build step: deploy the folder as-is
 - `brand/` — logos, favicon, PWA icons, muscle-map SVGs, camera guide SVGs.
 - `recipes/` — `recipes.json` + 1:1 and 9:16 images.
 - `about.md`, `terms.md` — page copy loaded at runtime.
+- `home.html`, `privacy.html`, `terms.html` + `legal.css` — public pages at /home, /privacy, /terms for Google OAuth verification (Branding: home page = /home). `terms.html` is generated from `terms.md`; regenerate it when the terms change. Keep the app name on /home exactly "THE 15 PROJECT" (must match the consent screen).
 
 ## Environment variables (Vercel → Settings → Environment Variables)
 - `OPENAI_API_KEY` (required for voice, onboarding chat, playlists AI)
