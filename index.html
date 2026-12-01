@@ -1543,12 +1543,12 @@ Object.values(EX).forEach(e=>{if(HAS.has(e.id))e.asset='exercises/'+e.id+'.png';
 const SP_ID='dc741471657c4813b70c7b3befa2ae92';
 const SP_SCOPES='user-read-playback-state user-modify-playback-state user-read-currently-playing playlist-read-private playlist-read-collaborative playlist-modify-private playlist-modify-public user-top-read user-read-private';
 const SP_REDIRECT=()=>location.origin+'/callback';
-const SP_OK_HOST=()=>/(^|\.)vercel\.app$|^127\.0\.0\.1$/.test(location.hostname);
+const SP_OK_HOST=()=>/(^|\.)the15project\.app$|(^|\.)vercel\.app$|^127\.0\.0\.1$/.test(location.hostname);
 const MIXQ={'POWER HOUSE':['progressive house','house workout','dance house'],'MOVE FASTER':['electronic dance workout','energetic house','edm cardio'],'CHILL MOTION':['melodic house','chill house','deep house chill'],'FEEL GOOD':['feel good house','uplifting dance','happy house']};
 const rnd=n=>{const a=new Uint8Array(n);crypto.getRandomValues(a);return Array.from(a,x=>'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789'[x%62]).join('');};
 const pkce=async v=>{const d=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));return btoa(String.fromCharCode(...new Uint8Array(d))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');};
 const plFromUrl=u=>{const m=(u||'').match(/playlist[/:]([A-Za-z0-9]+)/);return m?m[1]:'';};
-const G_ID='402889763048-9n7cguj2aqo96b7s134far1tnsnig64j.apps.googleusercontent.com';
+const G_ID='915718319231-22dvolf263gh9ru7je4noro88obj0dud.apps.googleusercontent.com';
 const G_FOLDER='1qwidAn0F9LyUDTQJiaVFaggakZxsLAWt';
 const G_API_KEY='';
 const G_APP_ID=G_ID.split('-')[0];
@@ -1720,7 +1720,7 @@ if(ps0&&ps0.rcId!==this.state.rcId&&SP_OK_HOST()){const R2=RECIPES.find(r=>r.id=
     if(!r.pausedAt)this.forceUpdate();
   }
   beep(f,d){if(!this.state.settings.sound)return;try{this.ac=this.ac||new (window.AudioContext||window.webkitAudioContext)();const o=this.ac.createOscillator(),g=this.ac.createGain();o.frequency.value=f;g.gain.value=0.08;o.connect(g);g.connect(this.ac.destination);o.start();g.gain.exponentialRampToValueAtTime(0.0001,this.ac.currentTime+d);o.stop(this.ac.currentTime+d);}catch(e){}}
-  async spConnect(){if(!SP_OK_HOST()){this.flash('Connect from the-15-project.vercel.app');return;}const v=rnd(64),st=rnd(16);sessionStorage.setItem('f15.pkce',JSON.stringify({v,st}));
+  async spConnect(){if(!SP_OK_HOST()){this.flash('Connect from www.the15project.app');return;}const v=rnd(64),st=rnd(16);sessionStorage.setItem('f15.pkce',JSON.stringify({v,st}));
     location.href='https://accounts.spotify.com/authorize?'+new URLSearchParams({client_id:SP_ID,response_type:'code',redirect_uri:SP_REDIRECT(),code_challenge_method:'S256',code_challenge:await pkce(v),state:st,scope:SP_SCOPES});}
   async spCallback(){const q=new URLSearchParams(location.search);if(!q.get('code')&&!q.get('error'))return;let sv=null;try{sv=JSON.parse(sessionStorage.getItem('f15.pkce'));}catch(e){}sessionStorage.removeItem('f15.pkce');history.replaceState(null,'','/');
     if(q.get('error')||!sv||sv.st!==q.get('state')){this.setState({tab:'music',spMsg:'Spotify sign-in was cancelled or failed.'});return;}
@@ -2503,7 +2503,7 @@ if(ps0&&ps0.rcId!==this.state.rcId&&SP_OK_HOST()){const R2=RECIPES.find(r=>r.id=
       hasLog:!!(s.mixlog[k]&&s.mixlog[k].length),log:s.mixlog[k]&&s.mixlog[k][0]?'Last added: '+new Date(s.mixlog[k][0].at).toLocaleDateString('en-GB',{day:'numeric',month:'short'})+' · +'+s.mixlog[k][0].n+' tracks':''}));
     const ps=s.spState||{},pit=ps.item,artUrl=pit&&pit.album&&pit.album.images&&pit.album.images.length?pit.album.images[pit.album.images.length-1].url:'';
     const sp={on:spOn,off:!spOn,offOn:!spOn,hasMsg:!!s.spMsg,msg:s.spMsg,cantConnect:!spOn&&!SP_OK_HOST(),
-      status:spOn?(ps.device?'Connected · '+ps.device.name:'Connected · no active device'):(SP_OK_HOST()?'Not connected':'Not connected · connect from the-15-project.vercel.app'),statusColor:spOn?L:M,
+      status:spOn?(ps.device?'Connected · '+ps.device.name:'Connected · no active device'):(SP_OK_HOST()?'Not connected':'Not connected · connect from www.the15project.app'),statusColor:spOn?L:M,
       connectLabel:spOn?'Disconnect':'Connect Spotify',connBg:spOn?'transparent':L,connFg:spOn?L:BG,toggleConnect:()=>spOn?this.spDisconnect():this.spConnect(),reload:()=>this.spLoad(),
       devices:s.spDevices.map(d=>{const on=!!d.is_active;return {name:d.name+(d.type?' · '+d.type:''),on,border:on?L:'#24433D',fg:on?L:T,pick:()=>this.spDo(()=>this.sp('PUT','/me/player',{device_ids:[d.id],play:false}),'Using '+d.name).then(()=>this.spLoad())};}),noDevices:spOn&&!s.spDevices.length,
       note:spOn?'Playback runs in the Spotify app on the selected device; this app controls it. Choose a playlist per profile below. Nothing is added to your playlists without your approval.':'Spotify Premium + sign-in required. Playback runs in the Spotify app on your phone, computer or speaker; this app controls it. Until you connect, paste playlist links and use Open in Spotify.',
