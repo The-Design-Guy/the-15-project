@@ -22,8 +22,8 @@ Static PWA + Vercel serverless functions. No build step: deploy the folder as-is
 Redeploy after changing them.
 
 ## Client IDs (public, in index.html)
-- Spotify `SP_ID` — redirect URI `https://the-15-project.vercel.app/callback`.
-- Google Drive `G_ID` — authorized JS origin `https://the-15-project.vercel.app`, scope `drive.file`.
+- Spotify `SP_ID` — redirect URIs `https://the-15-project.vercel.app/callback` and `https://www.the15project.app/callback` (register both in the Spotify dashboard).
+- Google Drive `G_ID` — OAuth client in its own Google Cloud project `the15project` (Drive API + Picker API enabled). Authorized JS origins `https://www.the15project.app` and `https://the15project.app`, scope `drive.file`, popup token flow (no redirect URIs).
 
 ## Known temporary setting
 - The opening splash currently plays on every load (set for screen recording). Normal rule: once per 30 minutes per device, mobile only.
